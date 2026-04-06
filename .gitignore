@@ -1,0 +1,8 @@
+# Compiled
+*.class
+bin/
+out/
+build/
+
+# IDE (opcional: manter config compartilhável)
+.idea/workspace.xml
